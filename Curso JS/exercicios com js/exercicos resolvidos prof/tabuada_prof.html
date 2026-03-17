@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+</head>
+
+<body>
+
+    <h1> Tabuada </h1>
+
+    <p>Digite um numero e click no botao calcular para ver o resultado</p>
+
+    <input type="number" id="numero">
+    <input type="button" value="calcular" onclick="calcular()">
+
+    <p id="res"></p>
+
+    <script>
+
+        function calcular() {
+            let numerodigitado = document.getElementById('numero').value
+            let resultado = document.getElementById('res')
+            
+            resultado.innerHTML = " "
+            for (let count = 1; count <= 10; count++) {
+                let calculo = numerodigitado * count
+               resultado.innerHTML += `${numerodigitado} X ${count} = ${calculo} <br> ` 
+            }
+        }
+
+
+
+        // let numerodigitado = window.prompt('Digite o numero para o calculo da tabuada')
+        //console.log(numerodigitado)
+
+        //for (let count = 1; count <= 10; count++) {
+        //   let calculo = numerodigitado * count
+        //  console.log(`${numerodigitado} X ${count} = ${calculo}`)
+        //}
+
+    </script>
+
+</body>
+
+</html>

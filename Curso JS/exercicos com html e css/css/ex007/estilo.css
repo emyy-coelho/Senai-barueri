@@ -1,0 +1,26 @@
+body{
+    background-color:#FFFFF0;
+    display: flex;
+}
+div{
+    background-color: #579BFA;
+    width: 200px;
+    height: 200px;
+    text-align: center;
+    font-size: 30px;
+    border: 3px solid black;
+    margin: 20px;
+}
+
+#div_01:hover{
+   background-color: #d40505;
+}
+#div_02:hover{
+   background-color: #eeff00;
+}
+#div_03:hover{
+   background-color: #1bd602;
+}
+#denji{
+    display: contents
+}

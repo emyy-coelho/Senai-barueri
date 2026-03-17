@@ -1,0 +1,24 @@
+body {
+    background-color: rgb(222, 252, 248);
+    font-size: 20px;
+}
+
+.container {
+    background-color: rgb(150, 72, 252);
+    display: flex;
+    margin: 10px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    cursor: crosshair;
+}
+
+.container>div {
+    background-color: rgb(166, 137, 247);
+    padding: 10px;
+    border: 2px solid black;
+    margin: 10px;
+    flex: auto;
+    text-align: center;
+    cursor: wait;
+}
+

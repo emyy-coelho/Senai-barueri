@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Allkin&family=Betania+Patmos&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+body{
+    background-color: rgb(177, 217, 252);
+    font-family: Betania Patmos;
+    font-size: 18px;
+}
+
+h1{
+    text-align: center;
+}
+
+
+#id_classes{
+    background-color: rgb(164, 95, 243);
+    color: rgb(226, 255, 99);
+}
+

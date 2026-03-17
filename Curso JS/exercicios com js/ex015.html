@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Formulário </title>
+
+    <style>
+        label {
+            display: block;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="titulo"> Trabalhando com formulario </h1>
+
+    <form id="formulario">
+
+        <label>Nome:
+            <input type="text" id="nome" required>
+        </label>
+
+        <label> CPF:
+            <input type="number" id="cpf" required>
+        </label>
+
+        <label> Idade:
+            <input type="number" name="idade" id="idade" min="0" max="10" required>
+        </label>
+
+        <label f>Email:
+            <input type="email" id="email">
+        </label>
+
+        <label> Senha:
+            <input type="password" required>
+        </label>
+
+        <label> Genêro
+            <input type="radio" name="genero" value="masculino"> masculino
+            <input type="radio" name="genero" value="feminino"> feminino
+        </label>
+
+        <label> Atividades
+            <input type="checkbox" name="bike"> Bike
+            <input type="checkbox" name="nadar"> Nadar
+            <input type="checkbox" name="Skate"> Skate
+        </label>
+
+        <input type="submit" value="Enviar">
+    </form>
+
+    <script>
+        let form = document.getElementById('formulario')
+
+        form.addEventListener('submit', (event) => {
+            event.preventDefault()
+            alert('Formulário enviado')
+
+            form.reset()
+        })
+
+    </script>
+
+</body>
+
+</html>
